@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITA 1961 vs ITA 2025 | Artha Vitta Consultancy Pvt. Ltd.</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0d2137;
+  --navy-mid: #1a3a5c;
+  --navy-light: #2c5f8a;
+  --gold: #c8a96e;
+  --gold-light: #e8d5b5;
+  --green: #4a8c3f;
+  --green-light: #5ca04e;
+  --bg: #f5f0e8;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --text-secondary: #555;
+  --border: #d9d0c0;
+  --row-even: #faf8f4;
+  --row-odd: #f0ece4;
+  --row-hover: #e8e0d0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Source Sans Pro', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+/* ── HEADER ─────────────────────────────────── */
+.header {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 50%, var(--navy-light) 100%);
+  padding: 0;
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+.header-top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 24px;
+}
+.logo-area {
+  display: flex; align-items: center; gap: 14px;
+}
+.logo-icon {
+  width: 48px; height: 48px;
+  background: var(--card);
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 900;
+  color: var(--navy);
+  border: 2px solid var(--gold);
+  line-height: 1.1;
+  text-align: center;
+  font-family: 'Merriweather', serif;
+}
+.firm-name {
+  font-size: 17px; font-weight: 900; color: var(--gold-light);
+  letter-spacing: 0.8px; line-height: 1.2;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.firm-sub {
+  font-size: 11px; color: var(--gold); letter-spacing: 1.5px;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.contact-bar {
+  display: flex; gap: 18px; align-items: center; flex-wrap: wrap;
+}
+.contact-item {
+  font-size: 11px; color: var(--gold); display: flex; align-items: center; gap: 5px;
+  text-decoration: none; opacity: 0.85;
+}
+.contact-item:hover { opacity: 1; }
+.tool-title-bar {
+  background: linear-gradient(90deg, var(--green) 0%, var(--green-light) 100%);
+  padding: 6px 24px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.tool-title {
+  font-size: 13px; font-weight: 700; color: #fff; letter-spacing: 1px;
+}
+.tool-version {
+  font-size: 10px; color: #ffffffaa; background: #00000022;
+  padding: 2px 10px; border-radius: 10px;
+}
+/* ── NAVIGATION ─────────────────────────────── */
+.nav-bar {
+  background: var(--navy);
+  display: flex; overflow-x: auto; border-bottom: 2px solid var(--gold);
+}
+.nav-btn {
+  padding: 12px 20px;
+  border: none; background: transparent;
+  color: #8aa8c8; font-size: 13px; font-weight: 600;
+  cursor: pointer; white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s; display: flex; align-items: center; gap: 7px;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.nav-btn:hover { color: var(--gold-light); background: #ffffff08; }
+.nav-btn.active {
+  color: var(--gold-light); border-bottom-color: var(--gold);
+  background: var(--navy-mid);
+}
+/* ── MAIN CONTENT ───────────────────────────── */
+.main { padding: 24px; max-width: 1200px; margin: 0 auto; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+/* ── CARDS ──────────────────────────────────── */
+.card {
+  background: var(--card); border-radius: 10px;
+  border: 1px solid var(--gold); margin-bottom: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+.card-header {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, rgba(200,169,110,0.13), rgba(200,169,110,0.06));
+  border-bottom: 1px solid rgba(200,169,110,0.3);
+  font-weight: 700; font-size: 15px; color: var(--navy-mid);
+}
+.card-header.green { background: linear-gradient(135deg, rgba(74,140,63,0.12), rgba(74,140,63,0.05)); border-bottom-color: rgba(74,140,63,0.3); }
+.card-header.red { background: linear-gradient(135deg, rgba(198,40,40,0.1), rgba(198,40,40,0.04)); border-bottom-color: rgba(198,40,40,0.25); }
+.card-header.blue { background: linear-gradient(135deg, rgba(21,101,192,0.1), rgba(21,101,192,0.04)); border-bottom-color: rgba(21,101,192,0.25); }
+.card-header.purple { background: linear-gradient(135deg, rgba(69,39,160,0.1), rgba(69,39,160,0.04)); border-bottom-color: rgba(69,39,160,0.25); }
+.card-body { padding: 16px 18px; }
+/* ── TABLES ─────────────────────────────────── */
+.table-wrap { overflow-x: auto; margin-bottom: 8px; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; }
+table.compact { font-size: 12px; }
+thead th {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  color: var(--gold-light); padding: 11px 14px; text-align: left;
+  font-weight: 700; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 0.8px; border-bottom: 2px solid var(--gold);
+  white-space: nowrap; position: sticky; top: 0;
+}
+table.compact thead th { padding: 8px 10px; }
+tbody tr { transition: background 0.12s; }
+tbody tr:nth-child(even) { background: var(--row-even); }
+tbody tr:nth-child(odd) { background: var(--row-odd); }
+tbody tr:hover { background: var(--row-hover); }
+tbody td {
+  padding: 10px 14px; border-bottom: 1px solid var(--border);
+  line-height: 1.45; color: #2c2c2c;
+}
+table.compact tbody td { padding: 7px 10px; }
+td.highlight { color: #8b4513; font-weight: 600; }
+td.new-section { color: var(--navy-mid); font-weight: 700; }
+/* ── SEARCH & FILTER ────────────────────────── */
+.search-box {
+  position: relative; margin-bottom: 14px;
+}
+.search-box input {
+  width: 100%; padding: 10px 14px 10px 38px;
+  border-radius: 8px; border: 1px solid var(--gold);
+  font-size: 14px; background: var(--row-even);
+  color: var(--navy); outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.search-box input:focus { border-color: var(--navy-mid); box-shadow: 0 0 0 2px rgba(26,58,92,0.15); }
+.search-icon { position: absolute; left: 12px; top: 10px; font-size: 16px; color: #999; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.filter-btn {
+  padding: 6px 16px; border-radius: 20px;
+  border: 1px solid var(--gold); background: var(--card);
+  color: var(--navy); font-size: 12px; font-weight: 600;
+  cursor: pointer; transition: all 0.2s;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.filter-btn.active {
+  border: 2px solid var(--navy); background: var(--navy);
+  color: var(--gold-light);
+}
+.filter-btn:hover:not(.active) { background: var(--row-hover); }
+/* ── INFO BOXES ─────────────────────────────── */
+.info-box {
+  padding: 10px 14px; border-radius: 8px; font-size: 13px;
+  margin-top: 12px; line-height: 1.6;
+}
+.info-box.warn { background: #fff8e7; border: 1px solid var(--gold-light); }
+.info-box.success { background: #e8f5e9; border: 1px solid #a5d6a7; }
+.info-box.info { background: #e3f2fd; border: 1px solid #90caf9; }
+.info-box.danger { background: #fce4ec; border: 1px solid #ef9a9a; }
+.info-box.green-struct { background: #e8f5e9; border: 1px solid #81c784; }
+.info-box strong { color: #8b4513; }
+.info-box.info strong { color: #1565c0; }
+.info-box.success strong { color: #2e7d32; }
+.info-box.danger strong { color: #c62828; }
+/* ── TOGGLE TABS (TDS/TCS) ─────────────────── */
+.toggle-group { display: flex; margin-bottom: 20px; }
+.toggle-btn {
+  flex: 1; padding: 12px 0; border: 2px solid var(--navy);
+  font-weight: 700; font-size: 15px; cursor: pointer;
+  transition: all 0.2s; background: var(--card); color: var(--navy);
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.toggle-btn:first-child { border-radius: 8px 0 0 8px; border-right: none; }
+.toggle-btn:last-child { border-radius: 0 8px 8px 0; }
+.toggle-btn.active { background: var(--navy); color: var(--gold-light); }
+/* ── CALCULATOR ─────────────────────────────── */
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.calc-grid.full { grid-column: 1 / -1; }
+.form-group label {
+  display: block; font-size: 12px; font-weight: 600;
+  color: var(--navy); margin-bottom: 4px;
+}
+.form-group input, .form-group select {
+  width: 100%; padding: 10px 12px; border-radius: 6px;
+  border: 1px solid var(--gold); font-size: 14px;
+  background: var(--row-even); outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.form-group input:focus, .form-group select:focus { border-color: var(--navy-mid); }
+.result-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.result-row {
+  display: flex; justify-content: space-between;
+  padding: 10px 14px; border-radius: 6px; font-size: 14px;
+}
+.result-row:nth-child(odd) { background: #f0f7f0; }
+.result-row:nth-child(even) { background: #e8f5e9; }
+.result-row .label { color: var(--text-secondary); }
+.result-row .value { font-weight: 700; color: var(--navy); }
+.total-bar {
+  margin-top: 16px; padding: 14px 18px;
+  background: linear-gradient(135deg, var(--navy-mid), var(--navy));
+  border-radius: 8px; display: flex;
+  justify-content: space-between; align-items: center;
+}
+.total-bar .label { color: var(--gold); font-size: 16px; font-weight: 700; }
+.total-bar .value { color: #fff; font-size: 22px; font-weight: 800; }
+/* ── TIMELINE ───────────────────────────────── */
+.timeline { display: flex; flex-wrap: wrap; gap: 12px; }
+.timeline-item {
+  flex: 1 1 200px; padding: 10px 14px; background: #f0f7f0;
+  border-left: 3px solid var(--green); border-radius: 0 6px 6px 0; font-size: 13px;
+}
+.timeline-item strong { color: var(--green); display: block; margin-bottom: 2px; }
+.timeline-item span { color: #444; }
+/* ── FOOTER ─────────────────────────────────── */
+.footer {
+  background: var(--navy); padding: 18px 24px;
+  text-align: center; border-top: 2px solid var(--green);
+}
+.footer-brand { color: var(--gold-light); font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.footer-contact { color: var(--gold); font-size: 12px; opacity: 0.8; margin-bottom: 8px; }
+.footer-contact a { color: var(--gold); text-decoration: none; }
+.footer-contact a:hover { text-decoration: underline; }
+.footer-disclaimer { color: #8aa8c855; font-size: 10px; line-height: 1.5; }
+/* ── GRID LAYOUTS ───────────────────────────── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+/* ── RESPONSIVE ─────────────────────────────── */
+@media (max-width: 768px) {
+  .header-top { flex-direction: column; gap: 8px; text-align: center; }
+  .contact-bar { justify-content: center; }
+  .nav-bar { justify-content: flex-start; }
+  .nav-btn { padding: 10px 14px; font-size: 12px; }
+  .main { padding: 14px; }
+  .calc-grid, .grid-2, .result-grid { grid-template-columns: 1fr; }
+  .firm-name { font-size: 14px; }
+  table { font-size: 11px; }
+}
+@media print {
+  .header, .nav-bar, .footer { position: static; }
+  .tab-panel { display: block !important; page-break-inside: avoid; }
+  .search-box, .filter-bar, .toggle-group { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="header">
+  <div class="header-top">
+    <div class="logo-area">
+      <div class="logo-icon">अर्थ<br>वित्त</div>
+      <div>
+        <div class="firm-name">ARTHA VITTA CONSULTANCY PVT. LTD.</div>
+        <div class="firm-sub">CA KESHAV MAHESHWARI</div>
+      </div>
+    </div>
+    <div class="contact-bar">
+      <a class="contact-item" href="tel:7575066099">📞 7575 066 099</a>
+      <a class="contact-item" href="https://www.arthavitta.com" target="_blank">🌐 www.arthavitta.com</a>
+      <a class="contact-item" href="mailto:office@arthavitta.com">✉ office@arthavitta.com</a>
+    </div>
+  </div>
+  <div class="tool-title-bar">
+    <div class="tool-title">📊 INCOME TAX ACT 1961 ↔ 2025 — COMPARISON TOOL</div>
+    <div class="tool-version">v1.0 • Updated: 07-Apr-2026</div>
+  </div>
+</header>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav-bar" id="navBar">
+  <button class="nav-btn active" data-tab="overview">◉ Overview</button>
+  <button class="nav-btn" data-tab="salary">💼 Salaried</button>
+  <button class="nav-btn" data-tab="business">🏢 Business</button>
+  <button class="nav-btn" data-tab="tds">📋 TDS / TCS</button>
+  <button class="nav-btn" data-tab="capgains">📈 Capital Gains</button>
+  <button class="nav-btn" data-tab="forms">📄 Forms & Terms</button>
+  <button class="nav-btn" data-tab="calculator">🧮 Tax Calculator</button>
+</nav>
+
+<!-- ═══ MAIN CONTENT ═══ -->
+<div class="main">
+
+<!-- ──────────────── OVERVIEW TAB ──────────────── -->
+<div class="tab-panel active" id="tab-overview">
+
+  <div class="card">
+    <div class="card-header">📌 About This Tool</div>
+    <div class="card-body">
+      <p style="line-height:1.7;color:#444;font-size:14px">
+        The <strong>Income Tax Act, 2025</strong> replaces the ITA 1961 effective <strong>1st April 2026</strong>.
+        This tool by <strong>Artha Vitta Consultancy Pvt. Ltd.</strong> provides a structured comparison for staff and clients across 
+        <em>Salary, Business, TDS/TCS, and Capital Gains</em> provisions. The new Act has <strong>536 sections</strong> (vs 819+),
+        <strong>23 chapters</strong>, and <strong>16 schedules</strong>. ~1,200 provisos and ~900 explanations have been removed or absorbed into plain language.
+      </p>
+      <div class="info-box warn" style="margin-top:14px">
+        <strong>⚠ Disclaimer:</strong> This tool is for reference purposes only. Always verify with the bare Act text and latest CBDT circulars/notifications before taking any tax position.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">🔑 Key Structural Changes</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Feature</th><th>ITA 1961</th><th>ITA 2025</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">Total Sections</td><td>819+</td><td class="new-section">536</td></tr>
+            <tr><td class="highlight">Schedules</td><td>14</td><td class="new-section">16</td></tr>
+            <tr><td class="highlight">Year Concept</td><td>Previous Year + Assessment Year</td><td class="new-section">Unified Tax Year</td></tr>
+            <tr><td class="highlight">Default Regime</td><td>Old Regime (deductions available)</td><td class="new-section">New Regime (limited deductions)</td></tr>
+            <tr><td class="highlight">TDS Framework</td><td>60+ separate sections (192–194T)</td><td class="new-section">3 sections: 392, 393, 394</td></tr>
+            <tr><td class="highlight">Tax Audit Report</td><td>Form 3CD</td><td class="new-section">Form 26</td></tr>
+            <tr><td class="highlight">Annual Info Statement</td><td>Form 26AS + AIS</td><td class="new-section">Form 168 (TY 2026-27 onwards)</td></tr>
+            <tr><td class="highlight">Provisos / Explanations</td><td>~1,200 provisos + ~900 explanations</td><td class="new-section">Absorbed into main text</td></tr>
+            <tr><td class="highlight">Digital Compliance</td><td>Partial</td><td class="new-section">Mandatory e-filing, digital records accepted</td></tr>
+            <tr><td class="highlight">CBDT Guidelines</td><td>Advisory in many cases</td><td class="new-section">Sec 400(2): Binding on all (restored)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">📊 Tax Slabs — New Regime (Default from TY 2026-27)</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Income Range</th><th>Tax Rate</th></tr></thead>
+          <tbody>
+            <tr><td>Up to ₹4,00,000</td><td class="new-section">Nil</td></tr>
+            <tr><td>₹4,00,001 – ₹8,00,000</td><td class="new-section">5%</td></tr>
+            <tr><td>₹8,00,001 – ₹12,00,000</td><td class="new-section">10%</td></tr>
+            <tr><td>₹12,00,001 – ₹16,00,000</td><td class="new-section">15%</td></tr>
+            <tr><td>₹16,00,001 – ₹20,00,000</td><td class="new-section">20%</td></tr>
+            <tr><td>₹20,00,001 – ₹24,00,000</td><td class="new-section">25%</td></tr>
+            <tr><td>Above ₹24,00,000</td><td class="new-section">30%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12px;color:#888;margin-top:6px">* Rebate u/s 87A: No tax payable if total income ≤ ₹12,00,000 under new regime. Standard deduction: ₹75,000 for salaried/pensioners.</p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Old Regime — Individual (Below 60)</div>
+      <div class="card-body">
+        <table class="compact"><thead><tr><th>Income Range</th><th>Rate</th></tr></thead><tbody>
+          <tr><td>Up to ₹2,50,000</td><td>Nil</td></tr>
+          <tr><td>₹2,50,001 – ₹5,00,000</td><td>5%</td></tr>
+          <tr><td>₹5,00,001 – ₹10,00,000</td><td>20%</td></tr>
+          <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">Old Regime — Senior Citizen (60-80)</div>
+      <div class="card-body">
+        <table class="compact"><thead><tr><th>Income Range</th><th>Rate</th></tr></thead><tbody>
+          <tr><td>Up to ₹3,00,000</td><td>Nil</td></tr>
+          <tr><td>₹3,00,001 – ₹5,00,000</td><td>5%</td></tr>
+          <tr><td>₹5,00,001 – ₹10,00,000</td><td>20%</td></tr>
+          <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header green">📅 Timeline</div>
+    <div class="card-body">
+      <div class="timeline">
+        <div class="timeline-item"><strong>13-Feb-2025</strong><span>IT Bill 2025 introduced in Lok Sabha</span></div>
+        <div class="timeline-item"><strong>Feb-Aug 2025</strong><span>Select Committee — 285 recommendations</span></div>
+        <div class="timeline-item"><strong>11-Aug-2025</strong><span>Revised Bill (No.2) introduced</span></div>
+        <div class="timeline-item"><strong>21-Aug-2025</strong><span>Presidential Assent received</span></div>
+        <div class="timeline-item"><strong>20-Mar-2026</strong><span>IT Rules 2026 notified</span></div>
+        <div class="timeline-item"><strong>01-Apr-2026</strong><span>ITA 2025 comes into force</span></div>
+        <div class="timeline-item"><strong>Jul-2027</strong><span>First ITR filing under ITA 2025 for TY 2026-27</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── SALARY TAB ──────────────── -->
+<div class="tab-panel" id="tab-salary">
+
+  <div class="card">
+    <div class="card-header">💼 Salaried Employees — Exemptions & Allowances Comparison</div>
+    <div class="card-body">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="salarySearch" placeholder="Search exemption, section, allowance..." oninput="filterSalaryTable()">
+      </div>
+      <div class="filter-bar" id="salaryFilters">
+        <button class="filter-btn active" onclick="setSalaryFilter('All')">All</button>
+        <button class="filter-btn" onclick="setSalaryFilter('Old')">Old Regime Only</button>
+        <button class="filter-btn" onclick="setSalaryFilter('New')">New Regime Only</button>
+      </div>
+      <div class="table-wrap">
+        <table id="salaryTable">
+          <thead><tr>
+            <th>Exemption / Allowance</th><th>ITA 1961 Reference</th><th>ITA 2025 Reference</th>
+            <th>Old Regime</th><th>New Regime</th><th>Key Remarks</th>
+          </tr></thead>
+          <tbody id="salaryBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header blue">📋 Chapter VI-A Deductions — Regime Availability</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table class="compact" id="deductionTable">
+          <thead><tr>
+            <th>Sec (1961)</th><th>Sec (2025)</th><th>Description</th>
+            <th>Limit</th><th>Old Regime</th><th>New Regime</th>
+          </tr></thead>
+          <tbody id="deductionBody"></tbody>
+        </table>
+      </div>
+      <div class="info-box info">
+        <strong>💡 Key Insight:</strong> Under the new regime (default in ITA 2025), only employer NPS contribution (Sec 80CCD(2) → Sec 123/Schedule XV) at 14% of salary is available as a deduction. Standard deduction of ₹75,000 is also available. All other Ch VI-A deductions require opting into the old regime.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── BUSINESS TAB ──────────────── -->
+<div class="tab-panel" id="tab-business">
+
+  <div class="card">
+    <div class="card-header">🏢 Business & Profession — Key Provisions Comparison</div>
+    <div class="card-body">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="bizSearch" placeholder="Search topic, section, keyword..." oninput="filterBizTable()">
+      </div>
+      <div class="filter-bar" id="bizFilters">
+        <button class="filter-btn active" onclick="setBizFilter('All')">All</button>
+        <button class="filter-btn" onclick="setBizFilter('Compliance')">Compliance</button>
+        <button class="filter-btn" onclick="setBizFilter('Audit')">Audit</button>
+        <button class="filter-btn" onclick="setBizFilter('Presumptive')">Presumptive</button>
+        <button class="filter-btn" onclick="setBizFilter('Deductions')">Deductions</button>
+        <button class="filter-btn" onclick="setBizFilter('Disallowances')">Disallowances</button>
+        <button class="filter-btn" onclick="setBizFilter('Minimum Tax')">Minimum Tax</button>
+        <button class="filter-btn" onclick="setBizFilter('International')">International</button>
+        <button class="filter-btn" onclick="setBizFilter('Anti-Avoidance')">Anti-Avoidance</button>
+      </div>
+      <div class="table-wrap">
+        <table id="bizTable">
+          <thead><tr><th>Topic</th><th>ITA 1961</th><th>ITA 2025</th><th>Category</th></tr></thead>
+          <tbody id="bizBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" style="background:linear-gradient(135deg,rgba(230,81,0,0.1),rgba(230,81,0,0.04));border-bottom-color:rgba(230,81,0,0.25)">⚡ Quick Reference — Business Thresholds</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table class="compact">
+          <thead><tr><th>Item</th><th>Threshold / Limit</th><th>Applicable Section (ITA 2025)</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">Tax Audit – Business</td><td>₹1 crore (₹10 crore if 95% digital)</td><td class="new-section">Sec 28</td></tr>
+            <tr><td class="highlight">Tax Audit – Profession</td><td>₹50 lakhs</td><td class="new-section">Sec 28</td></tr>
+            <tr><td class="highlight">Presumptive Business (44AD)</td><td>₹2 crore (₹3 crore if 95% digital)</td><td class="new-section">Sec 29(4)</td></tr>
+            <tr><td class="highlight">Presumptive Profession (44ADA)</td><td>₹50 lakhs (₹75 lakhs if 95% digital)</td><td class="new-section">Sec 29(5)</td></tr>
+            <tr><td class="highlight">Cash payment disallowance</td><td>₹10,000 per person per day</td><td class="new-section">Sec 35(a)</td></tr>
+            <tr><td class="highlight">TDS non-compliance disallowance</td><td>30% of sum payable</td><td class="new-section">Sec 35(b)</td></tr>
+            <tr><td class="highlight">Books of Account – Business</td><td>Turnover > ₹25 lakh (if 44AD not opted)</td><td class="new-section">Sec 27</td></tr>
+            <tr><td class="highlight">GST Registration (separate)</td><td>₹40 lakh (Goods) / ₹20 lakh (Services)</td><td>GST Act</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── TDS / TCS TAB ──────────────── -->
+<div class="tab-panel" id="tab-tds">
+
+  <div class="toggle-group">
+    <button class="toggle-btn active" id="tdsToggle" onclick="switchTdsTcs('tds')">📋 TDS Provisions</button>
+    <button class="toggle-btn" id="tcsToggle" onclick="switchTdsTcs('tcs')">📋 TCS Provisions</button>
+  </div>
+
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input type="text" id="tdsSearch" placeholder="Search section, nature, rate..." oninput="filterTdsTable()">
+  </div>
+
+  <!-- TDS Section -->
+  <div id="tdsSection">
+    <div class="card">
+      <div class="card-header">Tax Deducted at Source — Complete Mapping (ITA 1961 → ITA 2025)</div>
+      <div class="card-body">
+        <div class="info-box green-struct" style="margin-bottom:14px">
+          <strong>Structure:</strong> Sec 392 → Salary TDS | Sec 393 → Non-Salary TDS (3 Tables: Residents, Non-Residents, Any Person) | Sec 394 → TCS
+        </div>
+        <div class="table-wrap">
+          <table class="compact" id="tdsMainTable">
+            <thead><tr>
+              <th>Old Sec (1961)</th><th>New Sec (2025)</th><th>Nature of Payment</th>
+              <th>TDS Rate</th><th>Threshold</th><th>Return Form</th><th>Code</th>
+            </tr></thead>
+            <tbody id="tdsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TCS Section -->
+  <div id="tcsSection" style="display:none">
+    <div class="card">
+      <div class="card-header">Tax Collected at Source — Complete Mapping (ITA 1961 → ITA 2025)</div>
+      <div class="card-body">
+        <div class="table-wrap">
+          <table class="compact" id="tcsMainTable">
+            <thead><tr>
+              <th>Old Section (1961)</th><th>New Section (2025)</th><th>Nature</th>
+              <th>TCS Rate</th><th>Threshold</th>
+            </tr></thead>
+            <tbody id="tcsBody"></tbody>
+          </table>
+        </div>
+        <div class="info-box warn">
+          <strong>Key Change:</strong> TCS rates simplified to flat 2% for most categories (LRS, overseas tour packages). Return: Form 143 (was Form 27EQ). Sec 206AB/206CCA (higher TDS/TCS on non-filers) omitted in the new Act.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header purple">📝 Form Number Changes — TDS/TCS</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table class="compact">
+          <thead><tr><th>Old Form</th><th>New Form</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Form 16</td><td class="new-section">Form 130</td><td>Annual TDS Certificate – Salary</td></tr>
+            <tr><td>Form 16A</td><td class="new-section">Form 131</td><td>Quarterly TDS Certificate – Non-Salary</td></tr>
+            <tr><td>Form 24Q</td><td class="new-section">Form 138</td><td>Quarterly TDS Return – Salary</td></tr>
+            <tr><td>Form 26Q</td><td class="new-section">Form 140</td><td>Quarterly TDS Return – Non-Salary (Residents)</td></tr>
+            <tr><td>Form 27Q</td><td class="new-section">Form 141</td><td>Quarterly TDS Return – Non-Residents</td></tr>
+            <tr><td>Form 27EQ</td><td class="new-section">Form 143</td><td>Quarterly TCS Return</td></tr>
+            <tr><td>Form 27D</td><td class="new-section">Form 133</td><td>TCS Certificate</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── CAPITAL GAINS TAB ──────────────── -->
+<div class="tab-panel" id="tab-capgains">
+
+  <div class="card">
+    <div class="card-header">📈 Holding Period Classification</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Asset Type</th><th>STCG (Holding Period)</th><th>LTCG (Holding Period)</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">Listed Equity Shares</td><td>≤ 12 months</td><td>&#62; 12 months</td></tr>
+            <tr><td class="highlight">Equity-oriented Mutual Funds</td><td>≤ 12 months</td><td>&#62; 12 months</td></tr>
+            <tr><td class="highlight">Listed Bonds / Debentures</td><td>≤ 12 months</td><td>&#62; 12 months</td></tr>
+            <tr><td class="highlight">Unlisted Shares</td><td>≤ 24 months</td><td>&#62; 24 months</td></tr>
+            <tr><td class="highlight">Immovable Property</td><td>≤ 24 months</td><td>&#62; 24 months</td></tr>
+            <tr><td class="highlight">Debt Mutual Funds (post 01-Apr-2023)</td><td>Always STCG</td><td>N/A (slab rates)</td></tr>
+            <tr><td class="highlight">Gold / Jewellery</td><td>≤ 24 months</td><td>&#62; 24 months</td></tr>
+            <tr><td class="highlight">Virtual Digital Assets (Crypto)</td><td>Any period</td><td>N/A (flat 30%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header red">💰 Capital Gains Tax Rates — ITA 1961 vs ITA 2025</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Type of Gain</th><th>ITA 1961</th><th>ITA 2025</th><th>Key Remark</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">STCG – Listed Equity / Equity MF (STT paid)</td><td>Sec 111A — 15%</td><td class="new-section">Sec 196 — 20%</td><td>Rate increased from 15% to 20%</td></tr>
+            <tr><td class="highlight">LTCG – Listed Equity / Equity MF (STT paid)</td><td>Sec 112A — 10% above ₹1L exemption</td><td class="new-section">Sec 198 — 12.5% above ₹1.25L exemption</td><td>Rate 12.5% without indexation. Exemption ₹1.25 lakh/year</td></tr>
+            <tr><td class="highlight">LTCG – Other Assets (Land, Gold, Unlisted)</td><td>Sec 112 — 20% with indexation</td><td class="new-section">Sec 197 — 12.5% without indexation</td><td>Indexation removed. Transitional choice for old property</td></tr>
+            <tr><td class="highlight">STCG – Other Assets</td><td>Taxed at slab rates</td><td>Taxed at slab rates</td><td>No change</td></tr>
+            <tr><td class="highlight">Virtual Digital Assets (Crypto)</td><td>Sec 115BBH — 30% flat</td><td>30% flat (no set-off)</td><td>Same treatment retained</td></tr>
+            <tr><td class="highlight">LTCG – Debt MF (post 01-Apr-2023)</td><td>Slab rates (no LTCG benefit)</td><td>Slab rates (always STCG)</td><td>No LTCG benefit for debt MF</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-box danger">
+        <strong>⚠ Important:</strong> Indexation benefit removed for most assets under ITA 2025. Uniform 12.5% LTCG rate replaces 20% with indexation. For immovable property acquired before specified dates, a transitional choice to compute under old provisions (20% with indexation) may be available.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header green">🛡 Tax Saving Exemptions on Capital Gains</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Exemption</th><th>Old Sec (1961)</th><th>New Sec (2025)</th><th>Key Conditions</th><th>Regime</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">Sale of House → New House</td><td>Sec 54</td><td class="new-section">Sec 85</td><td>Buy 1yr before/2yrs after; Construct 3yrs. LTCG on residential house. Max 2 houses if CG ≤ ₹2Cr (once in lifetime)</td><td>Both</td></tr>
+            <tr><td class="highlight">Sale of Agri Land → New Agri Land</td><td>Sec 54B</td><td class="new-section">Sec 86</td><td>Land used for agriculture preceding 2 years. Purchase within 2 years</td><td>Both</td></tr>
+            <tr><td class="highlight">Compulsory Acquisition</td><td>Sec 54D</td><td class="new-section">Sec 87</td><td>Reinvest in industrial land/building within 3 years</td><td>Both</td></tr>
+            <tr><td class="highlight">Sale of Any LTCA → House</td><td>Sec 54F</td><td class="new-section">Sec 88</td><td>Invest full NET CONSIDERATION in house. Should not own >1 house on transfer date</td><td>Both</td></tr>
+            <tr><td class="highlight">54EC Bonds (NHAI/REC)</td><td>Sec 54EC</td><td class="new-section">Sec 89</td><td>Invest CG within 6 months. Max ₹50 lakh. 5-year lock-in</td><td>Both</td></tr>
+            <tr><td class="highlight">Capital Gains Account Scheme</td><td>Sec 54(2) proviso</td><td class="new-section">Under Sec 85-89</td><td>Park funds in CGAS before ITR due date if purchase/construction not complete</td><td>Both</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-box success">
+        <strong>💡 Planning Tips:</strong><br>
+        • Equity LTCG exemption raised to ₹1.25 lakh per tax year — spread sales across years.<br>
+        • Sec 54EC bonds (NHAI/REC): Max ₹50 lakh, 5-year lock-in. Invest within 6 months of sale.<br>
+        • Capital Gains Account Scheme: Park funds before ITR due date if purchase/construction not complete.<br>
+        • Sec 54F (→ Sec 88): Invest full NET CONSIDERATION (not just capital gain) for complete exemption.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── FORMS & TERMS TAB ──────────────── -->
+<div class="tab-panel" id="tab-forms">
+
+  <div class="card">
+    <div class="card-header">📄 Form Number Mapping — Old vs New</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Old Form (ITA 1961)</th><th>New Form (ITA 2025 / Rules 2026)</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Form 16</td><td class="new-section">Form 130</td><td>Annual TDS Certificate – Salary</td></tr>
+            <tr><td>Form 16A</td><td class="new-section">Form 131</td><td>Quarterly TDS Certificate – Non-Salary</td></tr>
+            <tr><td>Form 24Q</td><td class="new-section">Form 138</td><td>Quarterly TDS Return – Salary</td></tr>
+            <tr><td>Form 26Q</td><td class="new-section">Form 140</td><td>Quarterly TDS Return – Non-Salary (Residents)</td></tr>
+            <tr><td>Form 27Q</td><td class="new-section">Form 141</td><td>Quarterly TDS Return – Non-Residents</td></tr>
+            <tr><td>Form 27EQ</td><td class="new-section">Form 143</td><td>Quarterly TCS Return</td></tr>
+            <tr><td>Form 27D</td><td class="new-section">Form 133</td><td>TCS Certificate</td></tr>
+            <tr><td>Form 26AS</td><td class="new-section">Form 168</td><td>Annual Information Statement (TY 2026-27 onwards)</td></tr>
+            <tr><td>Form 3CD</td><td class="new-section">Form 26</td><td>Tax Audit Report</td></tr>
+            <tr><td>ITR-1 (Sahaj)</td><td class="new-section">ITR-1 (revised)</td><td>Return for Salaried individuals</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header purple">📖 Key Terminology Changes</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Old Term / Concept</th><th>New Term / Concept</th><th>Practical Impact</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">Previous Year / Financial Year</td><td class="new-section">Tax Year</td><td>Single unified concept. TY 2026-27 = Apr 2026 to Mar 2027.</td></tr>
+            <tr><td class="highlight">Assessment Year</td><td class="new-section">Discontinued</td><td>No separate AY. Return filed for the Tax Year itself.</td></tr>
+            <tr><td class="highlight">Assessee in default</td><td class="new-section">Person in default</td><td>Terminology simplification.</td></tr>
+            <tr><td class="highlight">Section 10(14) exemptions</td><td class="new-section">Schedule I exemptions</td><td>Moved from scattered sections to consolidated Schedule.</td></tr>
+            <tr><td class="highlight">Chapter VI-A deductions</td><td class="new-section">Schedule XV read with Sec 123</td><td>All deductions consolidated into one schedule.</td></tr>
+            <tr><td class="highlight">AIS (Annual Information Statement)</td><td class="new-section">Form 168 (TY 2026-27 onwards)</td><td>New form number; AIS continues for AY 2026-27 under old Act.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header green">⏰ Important Due Dates — TY 2026-27 (ITA 2025)</div>
+    <div class="card-body">
+      <div class="table-wrap">
+        <table class="compact">
+          <thead><tr><th>Return / Form</th><th>Due Date</th><th>Remarks</th></tr></thead>
+          <tbody>
+            <tr><td class="highlight">ITR-1, ITR-2 (Salaried, no audit)</td><td>31st July 2027</td><td>For Tax Year 2026-27</td></tr>
+            <tr><td class="highlight">ITR-3, ITR-4 (Non-audit business)</td><td>31st August 2027</td><td>Extended from 31-Jul under ITA 2025</td></tr>
+            <tr><td class="highlight">ITR (Tax Audit cases)</td><td>31st October 2027</td><td>Sec 28 audit applicable</td></tr>
+            <tr><td class="highlight">ITR (Transfer Pricing cases)</td><td>30th November 2027</td><td>International transactions</td></tr>
+            <tr><td class="highlight">Tax Audit Report (Form 26)</td><td>30th September 2027</td><td>Was Form 3CD</td></tr>
+            <tr><td class="highlight">TDS Return Q1 (Apr-Jun)</td><td>31st July 2026</td><td>Form 138 (salary) / Form 140 (non-salary)</td></tr>
+            <tr><td class="highlight">TDS Return Q4 (Jan-Mar)</td><td>31st May 2027</td><td>Last quarter of TY 2026-27</td></tr>
+            <tr><td class="highlight">Advance Tax (4 instalments)</td><td>15 Jun / 15 Sep / 15 Dec / 15 Mar</td><td>Same schedule as before</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────── CALCULATOR TAB ──────────────── -->
+<div class="tab-panel" id="tab-calculator">
+
+  <div class="card">
+    <div class="card-header">🧮 Quick Tax Calculator (TY 2026-27)</div>
+    <div class="card-body">
+      <div class="calc-grid">
+        <div class="form-group">
+          <label>Gross Total Income (₹)</label>
+          <input type="number" id="calcIncome" placeholder="e.g. 1500000" oninput="calculateTax()">
+        </div>
+        <div class="form-group">
+          <label>Tax Regime</label>
+          <select id="calcRegime" onchange="calculateTax(); toggleOldFields()">
+            <option value="new">New Regime (Default)</option>
+            <option value="old">Old Regime (Opt-in)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Age Category</label>
+          <select id="calcAge" onchange="calculateTax()">
+            <option value="below60">Below 60</option>
+            <option value="above60">60–80 (Senior Citizen)</option>
+            <option value="above80">80+ (Super Senior)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Employer NPS Contribution (₹)</label>
+          <input type="number" id="calcNPS" placeholder="0" oninput="calculateTax()">
+        </div>
+      </div>
+
+      <div class="calc-grid" id="oldRegimeFields" style="display:none;margin-top:16px">
+        <div class="form-group">
+          <label>Sec 80C Investments (₹)</label>
+          <input type="number" id="calc80C" placeholder="Max 1,50,000" oninput="calculateTax()">
+        </div>
+        <div class="form-group">
+          <label>Sec 80D Health Insurance (₹)</label>
+          <input type="number" id="calc80D" placeholder="Max 25,000 / 50,000" oninput="calculateTax()">
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label>HRA Exemption Amount (₹)</label>
+          <input type="number" id="calcHRA" placeholder="Compute as per Sec 10(13A)" oninput="calculateTax()">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none">
+    <div class="card-header green">📊 Tax Computation Result</div>
+    <div class="card-body">
+      <div class="result-grid">
+        <div class="result-row"><span class="label">Gross Income</span><span class="value" id="resGross">—</span></div>
+        <div class="result-row"><span class="label">Total Deductions</span><span class="value" id="resDed">—</span></div>
+        <div class="result-row"><span class="label">Taxable Income</span><span class="value" id="resTaxable">—</span></div>
+        <div class="result-row"><span class="label">Income Tax</span><span class="value" id="resTax">—</span></div>
+        <div class="result-row"><span class="label">Surcharge</span><span class="value" id="resSurcharge">—</span></div>
+        <div class="result-row"><span class="label">H&E Cess (4%)</span><span class="value" id="resCess">—</span></div>
+      </div>
+      <div class="total-bar">
+        <span class="label">TOTAL TAX LIABILITY</span>
+        <span class="value" id="resTotal">—</span>
+      </div>
+      <p style="font-size:11px;color:#999;margin-top:8px">
+        * Approximate calculation. Surcharge marginal relief, 87A rebate conditions, and specific exemptions may vary. Consult CA Keshav Maheshwari for exact computation.
+      </p>
+    </div>
+  </div>
+</div>
+
+</div><!-- .main -->
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-brand">ARTHA VITTA CONSULTANCY PVT. LTD.</div>
+  <div class="footer-contact">
+    CA Keshav Maheshwari &nbsp;|&nbsp;
+    <a href="tel:7575066099">📞 7575 066 099</a> &nbsp;|&nbsp;
+    <a href="mailto:office@arthavitta.com">✉ office@arthavitta.com</a> &nbsp;|&nbsp;
+    <a href="https://www.arthavitta.com" target="_blank">🌐 www.arthavitta.com</a><br>
+    📍 506, Shitiratna, Panchvati Cross Roads, Near Radisson Blu Hotel, C.G. Road, Ahmedabad - 380006
+  </div>
+  <div class="footer-disclaimer">
+    This tool is for reference purposes only. Always verify with the bare Act text and latest CBDT circulars/notifications before taking any tax position.<br>
+    Effective from 01-Apr-2026 | © 2026 Artha Vitta Consultancy Pvt. Ltd. All rights reserved.
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- JAVASCRIPT — ALL DATA + INTERACTIVITY -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<script>
+// ══════════════════════════════════════════════════════════════
+// EDITABLE DATABASE — Update this to refresh all tool data
+// ══════════════════════════════════════════════════════════════
+const DB = {
+  salary: [
+    { item:"Standard Deduction", old:"Sec 16(ia) — ₹50,000 (Old) / ₹75,000 (New from FY24-25)", new2025:"Sec 58(2) — ₹75,000 under New Regime. Old: ₹50,000.", oldR:"₹50,000", newR:"₹75,000", remarks:"Codified in Act itself under ITA 2025." },
+    { item:"House Rent Allowance (HRA)", old:"Sec 10(13A) r/w Rule 2A — Least of (a) Actual HRA, (b) 50%/40% of salary, (c) Rent – 10% salary", new2025:"Sec 15(2) / Schedule I — Same formula. 8 metro cities now qualify for 50%: Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune, Ahmedabad", oldR:"Available", newR:"Not Available", remarks:"8 metro cities for 50% HRA under ITA 2025." },
+    { item:"Leave Travel Allowance (LTA)", old:"Sec 10(5) — Travel within India, 2 journeys in block of 4 years", new2025:"Sec 15(2) / Schedule I — Same provisions", oldR:"Available", newR:"Not Available", remarks:"Block year concept continues." },
+    { item:"Children Education Allowance", old:"Sec 10(14) r/w Rule 2BB — ₹100/month per child (max 2)", new2025:"Schedule I — Same limit retained", oldR:"Available", newR:"Not Available", remarks:"Hostel: ₹300/month per child." },
+    { item:"Gratuity", old:"Sec 10(10) — Govt: fully exempt. Others: ₹20,00,000", new2025:"Sec 15(2) / Schedule I — Same limits", oldR:"Exempt (both)", newR:"Exempt (both)", remarks:"Exempt under both regimes." },
+    { item:"Leave Encashment", old:"Sec 10(10AA) — Govt: fully exempt. Others: ₹25,00,000", new2025:"Schedule I — ₹25,00,000 limit", oldR:"Exempt (both)", newR:"Exempt (both)", remarks:"Retirement-time encashment exempt." },
+    { item:"Commuted Pension", old:"Sec 10(10A) — Govt: fully exempt. Others: 1/3 or 1/2", new2025:"Schedule I — Full deduction from specified pension schemes", oldR:"Exempt", newR:"Exempt", remarks:"Enhanced clarity for specified schemes." },
+    { item:"Voluntary Retirement", old:"Sec 10(10C) — Up to ₹5,00,000 exempt", new2025:"Schedule I — Same ₹5,00,000 limit", oldR:"Exempt (both)", newR:"Exempt (both)", remarks:"One-time lifetime exemption." },
+    { item:"Employer NPS Contribution", old:"Sec 80CCD(2) — 10% of salary (14% Central Govt)", new2025:"Sec 123 / Schedule XV — 14% for ALL employers under new regime", oldR:"10%/14%(Govt)", newR:"14% for all", remarks:"Significant benefit — 14% for all employers." },
+    { item:"Perquisites – Rent-Free Accommodation", old:"Sec 17(2) r/w Rule 3 — Taxable per prescribed valuation", new2025:"Sec 58 / Schedule II — Same valuation", oldR:"Taxable", newR:"Taxable", remarks:"Taxable under both regimes." },
+    { item:"Transport Allowance (Disabled)", old:"Sec 10(14) r/w Rule 2BB — ₹3,200/month", new2025:"Schedule I — Same exemption", oldR:"Available", newR:"Available", remarks:"Available under both regimes for disabled." },
+    { item:"Retrenchment Compensation", old:"Sec 10(10B) — Exempt up to ₹5,00,000", new2025:"Schedule I — Same limit", oldR:"Exempt (both)", newR:"Exempt (both)", remarks:"" },
+  ],
+  deductions: [
+    { s1961:"80C", s2025:"Sec 123/Sch XV", desc:"LIC, PPF, ELSS, NSC, Tuition Fees, Home Loan Principal", limit:"₹1,50,000", oldR:"Yes", newR:"No" },
+    { s1961:"80CCC", s2025:"Sec 123/Sch XV", desc:"Annuity plan of LIC / other insurer", limit:"Within 80C", oldR:"Yes", newR:"No" },
+    { s1961:"80CCD(1)", s2025:"Sec 123/Sch XV", desc:"Employee NPS contribution", limit:"Within 80C", oldR:"Yes", newR:"No" },
+    { s1961:"80CCD(1B)", s2025:"Sec 123/Sch XV", desc:"Additional NPS contribution", limit:"₹50,000", oldR:"Yes", newR:"No" },
+    { s1961:"80CCD(2)", s2025:"Sec 123/Sch XV", desc:"Employer NPS contribution", limit:"14% of salary", oldR:"Yes", newR:"Yes (14%)" },
+    { s1961:"80D", s2025:"Sec 123/Sch XV", desc:"Health Insurance Premium", limit:"₹25K/₹50K(Sr)", oldR:"Yes", newR:"No" },
+    { s1961:"80E", s2025:"Sec 123/Sch XV", desc:"Education Loan Interest", limit:"No cap (8 yrs)", oldR:"Yes", newR:"No" },
+    { s1961:"80G", s2025:"Sec 123/Sch XV", desc:"Donations to specified funds/charities", limit:"50%/100%", oldR:"Yes", newR:"No" },
+    { s1961:"80GG", s2025:"Sec 123/Sch XV", desc:"Rent paid (no HRA)", limit:"₹5K/month", oldR:"Yes", newR:"No" },
+    { s1961:"80TTA", s2025:"Sec 123/Sch XV", desc:"Interest on savings account", limit:"₹10,000", oldR:"Yes", newR:"No" },
+    { s1961:"80TTB", s2025:"Sec 123/Sch XV", desc:"Interest – Senior Citizens", limit:"₹50,000", oldR:"Yes", newR:"No" },
+    { s1961:"80U", s2025:"Sec 123/Sch XV", desc:"Disabled Person", limit:"₹75K/₹1.25L", oldR:"Yes", newR:"No" },
+    { s1961:"80DD", s2025:"Sec 123/Sch XV", desc:"Disabled Dependent", limit:"₹75K/₹1.25L", oldR:"Yes", newR:"No" },
+    { s1961:"80DDB", s2025:"Sec 123/Sch XV", desc:"Medical Treatment (specified diseases)", limit:"₹40K/₹1L(Sr)", oldR:"Yes", newR:"No" },
+  ],
+  business: [
+    { topic:"Books of Account", old:"Sec 44AA — Income >₹1.5L or turnover >₹25L (profession); >₹10L if 44AD not opted", new2025:"Sec 27 — Same thresholds. Digital records explicitly accepted.", cat:"Compliance" },
+    { topic:"Tax Audit (44AB)", old:"Sec 44AB — Turnover >₹1Cr (₹10Cr if 95% digital). Profession: ₹50L", new2025:"Sec 28 — Same thresholds. Form 3CD → Form 26. New clauses 49-51 for TDS/TCS.", cat:"Audit" },
+    { topic:"Presumptive – Business (44AD)", old:"Sec 44AD — 6%/8% of turnover. Limit: ₹3Cr (95% digital) / ₹2Cr", new2025:"Sec 29(4) — Same rates/limits. Tabular format.", cat:"Presumptive" },
+    { topic:"Presumptive – Profession (44ADA)", old:"Sec 44ADA — 50% of receipts. ₹75L (95% digital) / ₹50L", new2025:"Sec 29(5) — Same 50% rate. Same limits.", cat:"Presumptive" },
+    { topic:"Depreciation", old:"Sec 32 r/w Rule 5 — Block of assets. WDV. Additional dep 20%.", new2025:"Sec 33 — Same WDV/SLM. Schedule III rates. Simplified.", cat:"Deductions" },
+    { topic:"Business Deductions (30-37)", old:"Sec 30-37 — Rent, repairs, insurance, salary, interest. TDS compliance required.", new2025:"Sec 34-35 — Consolidated. Sec 35(b): 30% disallowance if TDS not deducted.", cat:"Deductions" },
+    { topic:"Cash Payment Disallowance", old:"Sec 40A(3) — >₹10,000 in cash disallowed (₹35K transporters)", new2025:"Sec 35(a) — Same ₹10,000 limit. Digital emphasis.", cat:"Disallowances" },
+    { topic:"TDS Non-Compliance", old:"Sec 40(a)(ia) — 30% disallowed if TDS not deducted/deposited", new2025:"Sec 35(b) — Same 30% disallowance. Clearer language.", cat:"Disallowances" },
+    { topic:"Specified Business (35AD)", old:"Sec 35AD — 100% capex deduction (cold chain, hotels etc.)", new2025:"Sec 36 — Same. Schedule IV lists eligible businesses.", cat:"Deductions" },
+    { topic:"MAT / AMT", old:"Sec 115JB (MAT 15%) / 115JC (AMT 18.5%)", new2025:"Sec 207-218 — Same rates. Restructured Ch XIII.", cat:"Minimum Tax" },
+    { topic:"Transfer Pricing", old:"Sec 92A–92F — ALP for international & specified domestic transactions", new2025:"Sec 162-172 — Same framework. Treaty interpretation clarified.", cat:"International" },
+    { topic:"GAAR", old:"Sec 95-102 — General Anti-Avoidance Rules", new2025:"Sec 159-161 — Same substance. Reorganized.", cat:"Anti-Avoidance" },
+  ],
+  tds: [
+    { old:"192", n:"392(1)", nature:"Salary", rate:"Slab rates", thr:"Basic exemption", form:"Form 138", code:"—" },
+    { old:"192A", n:"392(2)", nature:"Premature EPF withdrawal", rate:"10%", thr:"₹50,000", form:"Form 140", code:"1001" },
+    { old:"193", n:"393(1) T1-Sl.1", nature:"Interest on securities", rate:"10%", thr:"₹10,000", form:"Form 140", code:"1002" },
+    { old:"194", n:"393(1) T1-Sl.2", nature:"Dividend", rate:"10%", thr:"₹5,000", form:"Form 140", code:"1003" },
+    { old:"194A", n:"393(1) T1-Sl.3", nature:"Interest (other than securities)", rate:"10%", thr:"₹40,000 (₹50K Sr)", form:"Form 140", code:"1004" },
+    { old:"194B", n:"393(1) T1-Sl.4(i)", nature:"Lottery / Crossword winnings", rate:"30%", thr:"₹10,000", form:"Form 140", code:"1005" },
+    { old:"194BB", n:"393(1) T1-Sl.4(ii)", nature:"Horse race winnings", rate:"30%", thr:"₹10,000", form:"Form 140", code:"1006" },
+    { old:"194C", n:"393(1) T1-Sl.6", nature:"Contractor payments", rate:"1%(Ind/HUF) / 2%(Others)", thr:"₹30K single / ₹1L agg.", form:"Form 140", code:"1008/1009" },
+    { old:"194D", n:"393(1) T1-Sl.7", nature:"Insurance commission", rate:"5%", thr:"₹15,000", form:"Form 140", code:"1010" },
+    { old:"194DA", n:"393(1) T1-Sl.8", nature:"Life insurance maturity", rate:"5%", thr:"₹1,00,000", form:"Form 140", code:"1011" },
+    { old:"194E", n:"393(2) T2-Sl.1", nature:"NR sportsperson payment", rate:"20%", thr:"Nil", form:"Form 141", code:"1041" },
+    { old:"194G", n:"393(1) T1-Sl.9", nature:"Lottery ticket commission", rate:"5%", thr:"₹15,000", form:"Form 140", code:"1012" },
+    { old:"194H", n:"393(1) T1-Sl.10", nature:"Commission / Brokerage", rate:"5%", thr:"₹15,000", form:"Form 140", code:"1013" },
+    { old:"194I(a)", n:"393(1) T1-Sl.11(i)", nature:"Rent – Plant & Machinery", rate:"2%", thr:"₹2,40,000", form:"Form 140", code:"1014" },
+    { old:"194I(b)", n:"393(1) T1-Sl.11(ii)", nature:"Rent – Land/Building/Furniture", rate:"10%", thr:"₹2,40,000", form:"Form 140", code:"1015" },
+    { old:"194IA", n:"393(1) T1-Sl.12", nature:"Immovable property transfer", rate:"1%", thr:"₹50,00,000", form:"Form 140", code:"1016" },
+    { old:"194IB", n:"393(1) T1-Sl.13", nature:"Rent by Ind/HUF (non-audit)", rate:"5%", thr:"₹50,000/month", form:"Form 140", code:"1017" },
+    { old:"194J", n:"393(1) T1-Sl.14", nature:"Professional / Technical fees", rate:"2%(tech) / 10%(prof)", thr:"₹30,000", form:"Form 140", code:"1018/1019" },
+    { old:"194K", n:"393(1) T1-Sl.15", nature:"Mutual Fund income", rate:"10%", thr:"₹5,000", form:"Form 140", code:"1020" },
+    { old:"194LA", n:"393(1) T1-Sl.16", nature:"Compulsory acquisition compensation", rate:"10%", thr:"₹2,50,000", form:"Form 140", code:"1021" },
+    { old:"194M", n:"393(1) T1-Sl.17", nature:"Contract/Commission/Prof by Ind/HUF", rate:"5%", thr:"₹50,00,000 p.a.", form:"Form 140", code:"1022" },
+    { old:"194N", n:"393(1) T1-Sl.18", nature:"Cash withdrawal from bank", rate:"2%/5%", thr:"₹1Cr / ₹20L(non-filer)", form:"Form 140", code:"1023" },
+    { old:"194O", n:"393(1) T1-Sl.19", nature:"E-commerce operator", rate:"1%", thr:"₹5,00,000", form:"Form 140", code:"1024" },
+    { old:"194Q", n:"393(1) T1-Sl.20", nature:"Purchase of goods", rate:"0.1%", thr:"₹50,00,000", form:"Form 140", code:"1025" },
+    { old:"194R", n:"393(1) T1-Sl.21", nature:"Business perquisites/benefits", rate:"10%", thr:"₹20,000", form:"Form 140", code:"1026" },
+    { old:"194S", n:"393(1) T1-Sl.22", nature:"Virtual Digital Asset (VDA)", rate:"1%", thr:"₹50K(spec)/₹10K(other)", form:"Form 140", code:"1027" },
+    { old:"194T", n:"393(1) T1-Sl.23", nature:"Payment to partners of firm", rate:"10%", thr:"₹20,000", form:"Form 140", code:"1028" },
+    { old:"195", n:"393(2) T2", nature:"Payment to Non-Residents", rate:"DTAA/Act rates", thr:"Nil (any amount)", form:"Form 141", code:"1041+" },
+    { old:"196B", n:"393(2) T2-Sl.6", nature:"Income from units (offshore fund)", rate:"10%", thr:"Nil", form:"Form 141", code:"1046" },
+    { old:"196D", n:"393(2) T2-Sl.8", nature:"Income of FII/FPI", rate:"20%", thr:"Nil", form:"Form 141", code:"1048" },
+  ],
+  tcs: [
+    { old:"206C(1) – Alcohol", n:"394(1) T-Sl.1(i)", nature:"Alcoholic liquor for human consumption", rate:"1%", thr:"Nil" },
+    { old:"206C(1) – Timber/Tendu", n:"394(1) T-Sl.1(ii)", nature:"Timber, tendu leaves, forest produce", rate:"2.5%", thr:"Nil" },
+    { old:"206C(1) – Scrap", n:"394(1) T-Sl.2", nature:"Sale of scrap", rate:"1%", thr:"Nil" },
+    { old:"206C(1) – Minerals", n:"394(1) T-Sl.3", nature:"Coal, lignite, iron ore", rate:"1%", thr:"Nil" },
+    { old:"206C(1C) – Motor Vehicle", n:"394(1) T-Sl.5", nature:"Motor vehicle > ₹10 lakh", rate:"1%", thr:"₹10,00,000" },
+    { old:"206C(1G) – LRS", n:"394(1) T-Sl.6", nature:"Remittance under LRS", rate:"2% (flat)", thr:"₹10,00,000" },
+    { old:"206C(1G) – Tour Package", n:"394(1) T-Sl.7", nature:"Overseas tour package", rate:"2% (flat)", thr:"₹10,00,000" },
+    { old:"206C(1H)", n:"394(1) T-Sl.8", nature:"Sale of goods", rate:"0.1%", thr:"₹50,00,000" },
+    { old:"206C(1F) – e-Sale Scrap", n:"394(1) T-Sl.4", nature:"E-commerce sale of scrap", rate:"2%", thr:"Nil" },
+  ],
+};
+
+// ══════════════════════════════════════════════════════════════
+// TAB SWITCHING
+// ══════════════════════════════════════════════════════════════
+let currentSalaryFilter = 'All';
+let currentBizFilter = 'All';
+
+document.querySelectorAll('.nav-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+// ══════════════════════════════════════════════════════════════
+// POPULATE TABLES
+// ══════════════════════════════════════════════════════════════
+function renderSalaryTable() {
+  const search = (document.getElementById('salarySearch').value || '').toLowerCase();
+  const tbody = document.getElementById('salaryBody');
+  tbody.innerHTML = '';
+  DB.salary.forEach(d => {
+    const matchSearch = !search || d.item.toLowerCase().includes(search) || d.old.toLowerCase().includes(search) || d.new2025.toLowerCase().includes(search);
+    const matchFilter = currentSalaryFilter === 'All' ||
+      (currentSalaryFilter === 'Old' && d.oldR !== 'Not Available') ||
+      (currentSalaryFilter === 'New' && d.newR !== 'Not Available');
+    if (matchSearch && matchFilter) {
+      tbody.innerHTML += `<tr>
+        <td class="highlight">${d.item}</td><td>${d.old}</td><td>${d.new2025}</td>
+        <td>${d.oldR}</td><td>${d.newR}</td><td>${d.remarks}</td>
+      </tr>`;
+    }
+  });
+}
+
+function renderDeductionTable() {
+  const tbody = document.getElementById('deductionBody');
+  tbody.innerHTML = '';
+  DB.deductions.forEach(d => {
+    tbody.innerHTML += `<tr>
+      <td class="highlight">${d.s1961}</td><td class="new-section">${d.s2025}</td>
+      <td>${d.desc}</td><td>${d.limit}</td><td>${d.oldR}</td><td>${d.newR}</td>
+    </tr>`;
+  });
+}
+
+function renderBizTable() {
+  const search = (document.getElementById('bizSearch').value || '').toLowerCase();
+  const tbody = document.getElementById('bizBody');
+  tbody.innerHTML = '';
+  DB.business.forEach(b => {
+    const matchSearch = !search || b.topic.toLowerCase().includes(search) || b.old.toLowerCase().includes(search) || b.new2025.toLowerCase().includes(search);
+    const matchFilter = currentBizFilter === 'All' || b.cat === currentBizFilter;
+    if (matchSearch && matchFilter) {
+      tbody.innerHTML += `<tr>
+        <td class="highlight">${b.topic}</td><td>${b.old}</td><td>${b.new2025}</td><td>${b.cat}</td>
+      </tr>`;
+    }
+  });
+}
+
+function renderTdsTable() {
+  const search = (document.getElementById('tdsSearch').value || '').toLowerCase();
+  const tdsBody = document.getElementById('tdsBody');
+  const tcsBody = document.getElementById('tcsBody');
+  tdsBody.innerHTML = '';
+  tcsBody.innerHTML = '';
+  DB.tds.forEach(t => {
+    const match = !search || t.nature.toLowerCase().includes(search) || t.old.toLowerCase().includes(search) || t.n.toLowerCase().includes(search);
+    if (match) {
+      tdsBody.innerHTML += `<tr>
+        <td>${t.old}</td><td class="new-section">${t.n}</td><td>${t.nature}</td>
+        <td>${t.rate}</td><td>${t.thr}</td><td>${t.form}</td><td>${t.code}</td>
+      </tr>`;
+    }
+  });
+  DB.tcs.forEach(t => {
+    const match = !search || t.nature.toLowerCase().includes(search) || t.old.toLowerCase().includes(search) || t.n.toLowerCase().includes(search);
+    if (match) {
+      tcsBody.innerHTML += `<tr>
+        <td>${t.old}</td><td class="new-section">${t.n}</td><td>${t.nature}</td>
+        <td>${t.rate}</td><td>${t.thr}</td>
+      </tr>`;
+    }
+  });
+}
+
+// ── Filters & Searches ──
+function filterSalaryTable() { renderSalaryTable(); }
+function setSalaryFilter(f) {
+  currentSalaryFilter = f;
+  document.querySelectorAll('#salaryFilters .filter-btn').forEach(b => b.classList.toggle('active', b.textContent.includes(f === 'All' ? 'All' : f === 'Old' ? 'Old' : 'New')));
+  renderSalaryTable();
+}
+function filterBizTable() { renderBizTable(); }
+function setBizFilter(f) {
+  currentBizFilter = f;
+  document.querySelectorAll('#bizFilters .filter-btn').forEach(b => b.classList.toggle('active', b.textContent === f));
+  renderBizTable();
+}
+function filterTdsTable() { renderTdsTable(); }
+
+function switchTdsTcs(which) {
+  document.getElementById('tdsSection').style.display = which === 'tds' ? 'block' : 'none';
+  document.getElementById('tcsSection').style.display = which === 'tcs' ? 'block' : 'none';
+  document.getElementById('tdsToggle').classList.toggle('active', which === 'tds');
+  document.getElementById('tcsToggle').classList.toggle('active', which === 'tcs');
+}
+
+// ══════════════════════════════════════════════════════════════
+// TAX CALCULATOR
+// ══════════════════════════════════════════════════════════════
+function toggleOldFields() {
+  document.getElementById('oldRegimeFields').style.display =
+    document.getElementById('calcRegime').value === 'old' ? 'grid' : 'none';
+}
+
+function fmt(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
+
+function calculateTax() {
+  const gross = parseFloat(document.getElementById('calcIncome').value) || 0;
+  if (gross === 0) { document.getElementById('resultCard').style.display = 'none'; return; }
+
+  const regime = document.getElementById('calcRegime').value;
+  const age = document.getElementById('calcAge').value;
+  const stdDed = regime === 'new' ? 75000 : 50000;
+  let totalDed = stdDed;
+
+  if (regime === 'old') {
+    totalDed += Math.min(parseFloat(document.getElementById('calc80C').value) || 0, 150000);
+    totalDed += Math.min(parseFloat(document.getElementById('calc80D').value) || 0, age === 'above60' || age === 'above80' ? 50000 : 25000);
+    totalDed += parseFloat(document.getElementById('calcHRA').value) || 0;
+  }
+  totalDed += Math.min(parseFloat(document.getElementById('calcNPS').value) || 0, gross * (regime === 'new' ? 0.14 : 0.10));
+
+  const taxable = Math.max(0, gross - totalDed);
+  let tax = 0;
+
+  if (regime === 'new') {
+    const slabs = [[400000,0],[400000,0.05],[400000,0.10],[400000,0.15],[400000,0.20],[400000,0.25],[Infinity,0.30]];
+    let rem = taxable;
+    for (const [lim, rate] of slabs) { const a = Math.min(rem, lim); tax += a * rate; rem -= a; if (rem <= 0) break; }
+    if (taxable <= 1200000) tax = 0;
+  } else {
+    let slabs;
+    if (age === 'above80') slabs = [[500000,0],[500000,0.20],[Infinity,0.30]];
+    else if (age === 'above60') slabs = [[300000,0],[200000,0.05],[500000,0.20],[Infinity,0.30]];
+    else slabs = [[250000,0],[250000,0.05],[500000,0.20],[Infinity,0.30]];
+    let rem = taxable;
+    for (const [lim, rate] of slabs) { const a = Math.min(rem, lim); tax += a * rate; rem -= a; if (rem <= 0) break; }
+    if (taxable <= 500000) tax = 0;
+  }
+
+  let surcharge = taxable > 50000000 ? tax*0.37 : taxable > 20000000 ? tax*0.25 : taxable > 10000000 ? tax*0.15 : taxable > 5000000 ? tax*0.10 : 0;
+  if (regime === 'new') surcharge = Math.min(surcharge, tax * 0.25);
+  const cess = (tax + surcharge) * 0.04;
+  const total = tax + surcharge + cess;
+
+  document.getElementById('resGross').textContent = fmt(gross);
+  document.getElementById('resDed').textContent = fmt(totalDed);
+  document.getElementById('resTaxable').textContent = fmt(taxable);
+  document.getElementById('resTax').textContent = fmt(tax);
+  document.getElementById('resSurcharge').textContent = fmt(surcharge);
+  document.getElementById('resCess').textContent = fmt(cess);
+  document.getElementById('resTotal').textContent = fmt(total);
+  document.getElementById('resultCard').style.display = 'block';
+}
+
+// ── Initialize all tables ──
+renderSalaryTable();
+renderDeductionTable();
+renderBizTable();
+renderTdsTable();
+</script>
+</body>
+</html>
